@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+/* Nav Bar Start */
+nav{
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img{
+    height: 70px;
+    padding: 20px;
+}
+.logoo{
+    margin-right: 15px;
+
+}
+.logoo img {
+    height: 60px;
+   
+}
+.logoo{
+    display: flex;
+    flex-direction: row;
+   align-items: center;
+   gap: 10px;
+}
+li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+}
+ul li{
+    list-style: none;
+}
+/* Links  */
+.links ul{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+/* Nav button */
+button{
+    border: none;
+    border-radius: 7px;
+    padding-inline: 10px;
+    padding-block: 6px;
+}
+/* Drop Down Menue */
+select{
+    border: none;
+    border-radius: 5px;
+    padding-inline: 5px;
+    padding-block: 5px;
+}
+/* Nav Bar End */
